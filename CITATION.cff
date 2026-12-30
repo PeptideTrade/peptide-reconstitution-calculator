@@ -6,8 +6,9 @@ authors: [{"name": "peptidetrade.net", "website": "https://peptidetrade.net/"}]
 version: "1.0.0"
 date-released: 2026-12-30
 license: "MIT"
+doi: "10.5281/zenodo.25795205"
 url: "https://peptidetrade.net/tools/peptide-reconstitution-calculator"
-repository-code: "https://github.com/peptidetrade-net/peptide-reconstitution-calculator"
-repository-artifact: "https://github.com/peptidetrade-net/peptide-reconstitution-calculator/releases/tag/v1.0.0"
+repository-code: "https://github.com/PeptideTrade/peptide-reconstitution-calculator"
+repository-artifact: "https://github.com/PeptideTrade/peptide-reconstitution-calculator/releases/tag/v1.0.0"
 abstract: "A dependency-free JavaScript module for research calculations. Computes concentration and theoretical aliquot balances using exact ratios. Counts are calculated before rounding. The software handles unavailable volume and complete replicate groups."
 keywords: ["Peptides", "Aliquots", "Mass concentration", "Volume balance"]

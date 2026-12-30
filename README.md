@@ -43,6 +43,8 @@ Use decimal strings for inputs. Invalid combinations raise a `RangeError` with a
 
 ## Citation and license
 
-peptidetrade.net (2026). *Peptide Reconstitution & Aliquot Calculator* (Version 1.0.0) [Computer software]. [GitHub release](https://github.com/peptidetrade-net/peptide-reconstitution-calculator/releases/tag/v1.0.0). Machine-readable citation data is in [CITATION.cff](CITATION.cff).
+peptidetrade.net. (2026). *Peptide Reconstitution & Aliquot Calculator* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25795205](https://doi.org/10.5281/zenodo.25795205)
+
+[GitHub release](https://github.com/PeptideTrade/peptide-reconstitution-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
 
 The [MIT License](LICENSE) covers the source, tests and documentation in this repository. PeptideTrade retains its trademark and logo rights. Linked websites and third-party material remain subject to their own terms.
