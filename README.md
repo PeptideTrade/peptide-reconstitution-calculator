@@ -2,7 +2,7 @@
 
 [Open the web calculator](https://peptidetrade.net/tools/peptide-reconstitution-calculator) · v1.0.0 · Developed and maintained by [peptidetrade.net](https://peptidetrade.net/)
 
-This dependency-free JavaScript module calculates theoretical concentration, volume per aliquot, complete aliquot count and remaining volume. It counts complete portions using exact ratios before rounding the display. A small volume loss can change the count even when the displayed concentration stays the same.
+This dependency-free JavaScript module calculates theoretical stock concentration and the volume of stock needed for each aliquot. It uses exact ratios to count complete aliquots before rounding the displayed values. Unrecoverable stock can reduce the number of complete aliquots without changing the concentration.
 
 ## Check a volume balance
 
